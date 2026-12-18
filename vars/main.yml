@@ -16,6 +16,7 @@
 
 _kube_version: "{{ __kube_version[kube_release] }}"
 __kube_version:
+  "1.38": 1.38.0
   "1.37": 1.37.4
   "1.36": 1.36.8
   "1.35": 1.35.12
@@ -27,6 +28,7 @@ __kube_version:
 
 _kube_master_python3_kubernetes_version: "{{ __kube_master_python3_kubernetes_version[kube_release] }}"
 __kube_master_python3_kubernetes_version:
+  "1.38": 38.0.0~dev0
   "1.37": 37.0.3
   "1.36": 36.0.3
   "1.35": 35.0.0
